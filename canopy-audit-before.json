@@ -1,0 +1,102 @@
+{
+ "E Corunna/south": {
+  "chunks": 60,
+  "trees": 2574,
+  "aerial_pct": 3.29,
+  "rendered_disc_pct": 0.85,
+  "ratio": 0.257,
+  "visual_ratio": 0.175,
+  "recall": 0.111,
+  "precision": 0.432
+ },
+ "E Point Edward/north": {
+  "chunks": 130,
+  "trees": 0,
+  "aerial_pct": 0.0,
+  "rendered_disc_pct": 0.0,
+  "ratio": 0.0,
+  "visual_ratio": 0.0,
+  "recall": 0.0,
+  "precision": null
+ },
+ "E Sarnia core": {
+  "chunks": 130,
+  "trees": 37903,
+  "aerial_pct": 12.93,
+  "rendered_disc_pct": 5.55,
+  "ratio": 0.429,
+  "visual_ratio": 0.292,
+  "recall": 0.14,
+  "precision": 0.327
+ },
+ "W Capac/far west": {
+  "chunks": 544,
+  "trees": 0,
+  "aerial_pct": 7.15,
+  "rendered_disc_pct": 0.0,
+  "ratio": 0.0,
+  "visual_ratio": 0.0,
+  "recall": 0.0,
+  "precision": null
+ },
+ "W Fort Gratiot/Lakeport": {
+  "chunks": 170,
+  "trees": 32809,
+  "aerial_pct": 8.08,
+  "rendered_disc_pct": 3.54,
+  "ratio": 0.439,
+  "visual_ratio": 0.298,
+  "recall": 0.344,
+  "precision": 0.784
+ },
+ "W Jeddo/northwest rural": {
+  "chunks": 238,
+  "trees": 14056,
+  "aerial_pct": 9.8,
+  "rendered_disc_pct": 1.0,
+  "ratio": 0.102,
+  "visual_ratio": 0.07,
+  "recall": 0.092,
+  "precision": 0.901
+ },
+ "W Lexington/north shore": {
+  "chunks": 288,
+  "trees": 13150,
+  "aerial_pct": 10.03,
+  "rendered_disc_pct": 0.09,
+  "ratio": 0.009,
+  "visual_ratio": 0.006,
+  "recall": 0.008,
+  "precision": 0.981
+ },
+ "W Port Huron core": {
+  "chunks": 88,
+  "trees": 35837,
+  "aerial_pct": 6.01,
+  "rendered_disc_pct": 4.73,
+  "ratio": 0.786,
+  "visual_ratio": 0.535,
+  "recall": 0.549,
+  "precision": 0.698
+ },
+ "W St Clair/south": {
+  "chunks": 264,
+  "trees": 14113,
+  "aerial_pct": 7.03,
+  "rendered_disc_pct": 0.08,
+  "ratio": 0.011,
+  "visual_ratio": 0.008,
+  "recall": 0.011,
+  "precision": 0.963
+ },
+ "W Wadhams/Kimball/Marysville": {
+  "chunks": 344,
+  "trees": 27187,
+  "aerial_pct": 7.12,
+  "rendered_disc_pct": 1.25,
+  "ratio": 0.176,
+  "visual_ratio": 0.12,
+  "recall": 0.139,
+  "precision": 0.791
+ }
+}

@@ -1,0 +1,11 @@
+import fs from 'fs';import {execSync} from 'child_process';
+const s=fs.readFileSync('site/index.html','utf8');
+let pass=0,fail=0;const ok=(c,n)=>{c?pass++:(fail++,console.log('FAIL',n))};
+ok(s.includes('nearest point ON a street segment'),'segment front');
+ok(s.includes('outlined door assembly'),'house outline');
+ok(s.includes('generic entrances (the maintainer'),'generic entrances');
+ok(s.includes('doorBase'),'interior anchor exact door');
+const out=execSync('python3 doors-audit.py').toString();
+ok(/house outlined doors.*: [5-9]\d{4}/.test(out),'house count '+out.split('\n')[1]);
+ok(/generic entrances.*: \d{4,5}/.test(out),'generic count');
+console.log(`doors-selftest ${pass} PASS ${fail} FAIL`);process.exit(fail?1:0);

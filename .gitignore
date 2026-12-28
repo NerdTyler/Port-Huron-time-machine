@@ -1,0 +1,11 @@
+site/data/
+site/download/
+site/vendor/
+raw/
+full_fidelity/
+historical/
+snapshots/
+staging-*/
+shots-*/
+__pycache__/
+*.zip

@@ -1,0 +1,48 @@
+import { createRequire } from 'module';
+const require = createRequire(import.meta.url);
+const E = require('./site/era-labels.js');
+let pass = 0, fail = 0;
+const eq = (name, year, want) => {
+  const r = E.resolve(name, year);
+  const got = r === undefined ? 'undefined' : r === null ? null : r.name;
+  if (got === want) pass++;
+  else { fail++; console.log('FAIL', name, year, 'got', got, 'want', want); }
+};
+eq('McMorran', 1900, 'City Hall / County Courthouse');
+eq('McMorran', 1955, 'City Hall site (burned 1949)');
+eq('McMorran', 1959, 'McMorran Place (under construction)');
+eq('McMorran', 2026, 'McMorran Place');
+eq('McMorran', 1860, null);
+eq('Imperial Theatre', 1950, 'Capitol Theatre');
+eq('Imperial Theatre', 1990, 'Capitol Theatre (dark)');
+eq('Imperial Theatre', 2026, 'Imperial Theatre');
+eq("Veteran's Park", 1880, 'Market Square');
+eq("Veteran's Park", 1950, 'Victoria Park');
+eq("Veteran's Park", 2026, 'Veterans Park');
+eq('Progressive Auto Sales Arena', 2005, 'Sarnia Sports and Entertainment Centre');
+eq('Progressive Auto Sales Arena', 2012, 'RBC Centre');
+eq('Progressive Auto Sales Arena', 2026, 'Progressive Auto Sales Arena');
+eq('Progressive Auto Sales Arena', 1990, null);
+eq('Birchwood Mall', 1985, null);
+eq('Birchwood Mall', 2026, 'Birchwood Mall');
+eq('Blue Water Bridge', 1900, 'Ferry to Canada');
+eq('Blue Water Bridge', 1950, 'Blue Water Bridge (1938 span)');
+eq('Blue Water Bridge', 2026, 'Blue Water Bridge');
+eq('Powers Diner', 1980, "J&J's");
+eq('Powers Diner', 2013, 'Powers Diner (closed)');
+eq('Powers Diner', 2026, "Nicky D's Burgerz");
+eq('Port Huron Museum', 1950, 'Carnegie Library');
+eq('Port Huron Museum', 2026, 'Port Huron Museum, Carnegie Center');
+eq('Lake Huron Medical Center', 1980, 'St. Joseph Mercy Hospital');
+eq('Bluewater Health', 1980, "St. Joseph's Hospital");
+eq('Sarnia General Hospital', 2026, 'Sarnia General site');
+eq('Old Post Office', 1980, 'U.S. Post Office');
+eq('Old Post Office', 2026, 'Old Post Office site');
+eq('SC4 / Sperry’s', 1950, "Sperry's");
+eq('Huron Lightship', 1950, 'Huron Lightship (on station)');
+eq('1515 Griswold St', 1900, null);
+eq("McDonald's", 1900, 'undefined'); /* generic gating, caller-side */
+if (E.classFloor("McDonald's") !== 1960) { fail++; console.log('FAIL chain floor'); } else pass++;
+if (E.classFloor('Some Church') !== 1880) { fail++; console.log('FAIL church floor'); } else pass++;
+console.log(`era-labels selftest: ${pass} PASS, ${fail} FAIL, timelines=${E.counts.timelines} spans=${E.counts.spans}`);
+process.exit(fail ? 1 : 0);

@@ -1,0 +1,12 @@
+{
+ "removed": {
+  "building": 38,
+  "footway": 9,
+  "road": 9,
+  "water_low": 763,
+  "pitch_beach": 1,
+  "main_water_low": 2700
+ },
+ "total_removed": 3520,
+ "kept": 601375
+}

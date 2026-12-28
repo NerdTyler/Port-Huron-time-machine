@@ -1,0 +1,118 @@
+{
+ "before": {
+  "E Corunna/south": {
+   "aerial_canopy_pct": 5.64,
+   "rendered_pct": 0.03,
+   "ratio": 0.005
+  },
+  "E Point Edward/north": {
+   "aerial_canopy_pct": 0.0,
+   "rendered_pct": 0.0,
+   "ratio": 0.0
+  },
+  "E Sarnia core": {
+   "aerial_canopy_pct": 10.17,
+   "rendered_pct": 0.17,
+   "ratio": 0.017
+  },
+  "W Fort Gratiot/Lakeport": {
+   "aerial_canopy_pct": 7.09,
+   "rendered_pct": 0.07,
+   "ratio": 0.01
+  },
+  "W Jeddo/northwest rural": {
+   "aerial_canopy_pct": 8.46,
+   "rendered_pct": 0.11,
+   "ratio": 0.013
+  },
+  "W Port Huron core": {
+   "aerial_canopy_pct": 4.75,
+   "rendered_pct": 0.36,
+   "ratio": 0.076
+  },
+  "W Wadhams/Kimball/Marysville": {
+   "aerial_canopy_pct": 4.76,
+   "rendered_pct": 0.11,
+   "ratio": 0.024
+  }
+ },
+ "after": {
+  "E Corunna/south": {
+   "aerial_canopy_pct": 5.64,
+   "rendered_pct": 0.51,
+   "ratio": 0.09
+  },
+  "E Point Edward/north": {
+   "aerial_canopy_pct": 0.0,
+   "rendered_pct": 0.0,
+   "ratio": 0.0
+  },
+  "E Sarnia core": {
+   "aerial_canopy_pct": 10.17,
+   "rendered_pct": 2.01,
+   "ratio": 0.197
+  },
+  "W Fort Gratiot/Lakeport": {
+   "aerial_canopy_pct": 7.09,
+   "rendered_pct": 1.57,
+   "ratio": 0.221
+  },
+  "W Jeddo/northwest rural": {
+   "aerial_canopy_pct": 8.46,
+   "rendered_pct": 0.8,
+   "ratio": 0.094
+  },
+  "W Port Huron core": {
+   "aerial_canopy_pct": 4.75,
+   "rendered_pct": 2.66,
+   "ratio": 0.56
+  },
+  "W Wadhams/Kimball/Marysville": {
+   "aerial_canopy_pct": 4.76,
+   "rendered_pct": 0.83,
+   "ratio": 0.174
+  }
+ },
+ "infill_west": 24000,
+ "naked_east_estimated": 15000,
+ "total": 147680,
+ "west": 106362,
+ "east": 41318,
+ "after_calibration": {
+  "E Corunna/south": {
+   "aerial_canopy_pct": 5.64,
+   "rendered_pct": 1.14,
+   "ratio": 0.203
+  },
+  "E Point Edward/north": {
+   "aerial_canopy_pct": 0.0,
+   "rendered_pct": 0.0,
+   "ratio": 0.0
+  },
+  "E Sarnia core": {
+   "aerial_canopy_pct": 10.17,
+   "rendered_pct": 4.6,
+   "ratio": 0.452
+  },
+  "W Fort Gratiot/Lakeport": {
+   "aerial_canopy_pct": 7.09,
+   "rendered_pct": 3.36,
+   "ratio": 0.474
+  },
+  "W Jeddo/northwest rural": {
+   "aerial_canopy_pct": 8.46,
+   "rendered_pct": 1.2,
+   "ratio": 0.141
+  },
+  "W Port Huron core": {
+   "aerial_canopy_pct": 4.75,
+   "rendered_pct": 3.87,
+   "ratio": 0.814
+  },
+  "W Wadhams/Kimball/Marysville": {
+   "aerial_canopy_pct": 4.76,
+   "rendered_pct": 1.3,
+   "ratio": 0.274
+  }
+ }
+}

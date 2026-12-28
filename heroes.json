@@ -1,0 +1,134 @@
+{
+ "blue_water_bridge": {
+  "azimuth_deg": 110.6,
+  "centre_xz": [
+   2152,
+   154
+  ],
+  "deck_profile": "y = crown - 0.045*max(0,|s|-140), clamp min 16 [E fitted to S grades 4.25-4.65%]",
+  "p_north": [
+   0.352,
+   -0.936
+  ],
+  "paint": "light grey steel both spans (1997 documented; 1938 same family [E]); 1938 rendered a touch darker",
+  "separation_m": 38.1,
+  "span_1938_north_westbound": {
+   "anchor_arm_m": 99.4,
+   "anchor_towers_s": [
+    -240,
+    240
+   ],
+   "approach": "deck truss 141m then girder spans on braced steel bents every ~20m to |s|~990, tails curve south to plazas",
+   "bottom_chord_pts": [
+    [
+     -240,
+     29.4
+    ],
+    [
+     -132.7,
+     26
+    ],
+    [
+     0,
+     46
+    ],
+    [
+     132.7,
+     26
+    ],
+    [
+     240,
+     29.4
+    ]
+   ],
+   "clearance_m": 46.3,
+   "deck_crown_m": 48.5,
+   "era": "1938+; single span two-way 1938-96",
+   "main_piers_s": [
+    -132.7,
+    132.7
+   ],
+   "main_span_m": 265.5,
+   "panel_m": 16.6,
+   "panels": 28,
+   "roadway_m": 9.75,
+   "top_chord": "y=64-20*(s/240)^2",
+   "top_chord_peak_m": 64.0,
+   "truss_planes_n": [
+    -5.5,
+    5.5
+   ],
+   "truss_unit_s": [
+    -240,
+    240
+   ],
+   "type": "arch-cantilever Warren through-truss",
+   "width_m": 11.6
+  },
+  "span_1997_south_eastbound": {
+   "anchor_span_m": 85,
+   "approach": "precast girder deck on concrete hammer-head piers every ~38m to |s|~931",
+   "arch_unit_s": [
+    -225.5,
+    225.5
+   ],
+   "clearance_m": 47.2,
+   "crown_m": 71.0,
+   "deck_crown_m": 49.7,
+   "era": "1997+ twin; blue decorative arch lighting 1997+ only (LED 2026), warm deck lights",
+   "hanger_spacing_m": 13.1,
+   "knuckles_s": [
+    -104.5,
+    104.5
+   ],
+   "main_piers_s": [
+    -140.5,
+    140.5
+   ],
+   "main_span_m": 281.0,
+   "rib_box_m": 1.2,
+   "rib_curve": "y=71-0.002106*s^2, blended into tie for |s|>190 [E]",
+   "ribs_n": [
+    -7.2,
+    7.2
+   ],
+   "tie_girder_m": [
+    1.2,
+    2.5
+   ],
+   "type": "continuous tied arch, vertical hangers",
+   "width_m": 15.5
+  },
+  "triangle_budget": "~25k tris LOD0 instanced box members + deck strips/piers",
+  "u_along_canada": [
+   0.936,
+   0.352
+  ],
+  "placement": "Each span rides its real OSM carriageway centreline (Blue Water Bridge ways + CBP/CBSA plaza lanes + I-94/Hwy 402 continuations), s=arc length from main-span centre; Catmull-Rom spline, residual vs OSM <1m (the maintainer QA 2026-12-23 18:51: straight-axis version was up to 169m north on west approach, deck 1.8m from Elmwood St house centre, 178m overshoot past CA abutment, not connected to highway). Deck extends to I-94 merge west (x~760-850) and Hwy 402 east (x~3400), descending to grade. Control points embedded in site/index.html BW_N/BW_S; BLUE WATER reuse: same chains."
+ },
+ "movable_bridges": {
+  "animation": "boat-tied openings, compressed time: highway draws stagger Military/10th :00/:30, 7th :15/:45 in reality; diorama cycle compresses this into a believable boat transit sequence, stated in HUD",
+  "gtw_rail": "Scherzer rolling lift 1929, default raised in boating season, lowers for trains (diorama: raised default)",
+  "pere_marquette": "Abt bascule 1931, locked open, demolished Apr 2023: era-only, absent present; position estimated at river mouth",
+  "source": "corridor bridge_heroes (research-bridges.md; USCG 33 CFR 117.625)"
+ },
+ "note": "Parametric hero parameters for Port Huron Time Machine diorama. BLUE WATER reuse: integrator merges into shared corridor heroes later (corridor is S1-owned in S2 slice; this file is the local extension). Bridge hero records (movable bascules) are consumed from corridor osm.json bridge_heroes; Blue Water Bridge params below from research-bluewater-bridge.md (MDOT/HAER/Modjeski; [S]=sourced [D]=derived [E]=estimate).",
+ "griswold_1515": {
+  "address": "1515 Griswold St, Port Huron",
+  "source": "father-in-law photos 2026-12-23 (reference only, not shipped); the maintainer ruling: no golden retriever",
+  "footprint_m": [
+   10.0,
+   12.4
+  ],
+  "height_m": 7.0,
+  "year_built": 1913,
+  "centre_xz": [
+   695.4,
+   3653.3
+  ],
+  "front": "+z (north, Griswold St)",
+  "facade_notes": "White/grey two-storey, stone foundation, dark shingle upper front, full-width porch: round columns, white balustrade, louver privacy panels, teal porch ceiling, stone porch base/steps white caps, trimmed hedges, mature oak street trees, concrete sidewalk/walkway. Modern (2000+): American flag, string lights, teal planters red geraniums.",
+  "back_notes": "Bay window warm lit, wood deck, patriotic bunting (modern), lattice skirt, deck stairs, arborvitae hedge row along wood fence west lot line, young tree, concrete path, orange hose coil.",
+  "era": "house 1913+; modern details 2000+"
+ }
+}

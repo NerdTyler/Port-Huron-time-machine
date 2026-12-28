@@ -1,0 +1,16 @@
+import fs from 'node:fs';
+const trees = JSON.parse(fs.readFileSync('site/data/trees.json'));
+const man = JSON.parse(fs.readFileSync('site/data/manifest.json'));
+const rep = JSON.parse(fs.readFileSync('canopy-report.json'));
+const idx = fs.readFileSync('site/index.html', 'utf8');
+let fail = 0; const ok = (c, m) => { console.log((c ? 'PASS' : 'FAIL'), m); if (!c) fail++; };
+ok(trees.t.length === man.counts.trees, `tree count matches manifest ${trees.t.length}`);
+ok(trees.t.length <= 620000, `perf cap ${trees.t.length} <= 620000 (chunk-streamed residency, spawn ~99.5k)`);
+ok(rep.infill_west > 0 && rep.naked_east_estimated > 0, 'west infill + east naked-crown present');
+ok(rep.after_calibration['W Port Huron core'].ratio > 0.7, 'PH core rendered/aerial ratio > 0.7');
+ok(rep.after_calibration['E Sarnia core'].ratio > rep.before['E Sarnia core'].ratio * 5, 'Sarnia ratio improved >5x (estimated)');
+const scales = trees.t.map(t => t[2]).sort((a, b) => a - b);
+ok(scales[Math.floor(scales.length / 2)] > 3, 'median crown scale mature, not shrub');
+ok(idx.includes('size by age/era') && idx.includes('father-in-law oral history'), 'era age sizing + oral-history label in renderer');
+ok(idx.includes('replacement generation'), 'decline/replacement in growth curve');
+console.log(fail ? `${fail} FAIL` : 'ALL PASS'); process.exit(fail ? 1 : 0);

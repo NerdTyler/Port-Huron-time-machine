@@ -1,0 +1,102 @@
+{
+ "E Corunna/south": {
+  "chunks": 60,
+  "trees": 25561,
+  "aerial_pct": 3.29,
+  "rendered_disc_pct": 4.27,
+  "ratio": 1.297,
+  "visual_ratio": 0.882,
+  "recall": 0.555,
+  "precision": 0.428
+ },
+ "E Point Edward/north": {
+  "chunks": 130,
+  "trees": 10,
+  "aerial_pct": 0.0,
+  "rendered_disc_pct": 0.0,
+  "ratio": 6.061,
+  "visual_ratio": 4.121,
+  "recall": 0.583,
+  "precision": 0.096
+ },
+ "E Sarnia core": {
+  "chunks": 130,
+  "trees": 83710,
+  "aerial_pct": 12.93,
+  "rendered_disc_pct": 8.17,
+  "ratio": 0.632,
+  "visual_ratio": 0.43,
+  "recall": 0.224,
+  "precision": 0.354
+ },
+ "W Capac/far west": {
+  "chunks": 544,
+  "trees": 72997,
+  "aerial_pct": 7.15,
+  "rendered_disc_pct": 1.25,
+  "ratio": 0.175,
+  "visual_ratio": 0.119,
+  "recall": 0.117,
+  "precision": 0.667
+ },
+ "W Fort Gratiot/Lakeport": {
+  "chunks": 170,
+  "trees": 72119,
+  "aerial_pct": 8.08,
+  "rendered_disc_pct": 5.1,
+  "ratio": 0.631,
+  "visual_ratio": 0.429,
+  "recall": 0.514,
+  "precision": 0.814
+ },
+ "W Jeddo/northwest rural": {
+  "chunks": 238,
+  "trees": 71053,
+  "aerial_pct": 9.8,
+  "rendered_disc_pct": 3.07,
+  "ratio": 0.313,
+  "visual_ratio": 0.213,
+  "recall": 0.249,
+  "precision": 0.796
+ },
+ "W Lexington/north shore": {
+  "chunks": 288,
+  "trees": 72135,
+  "aerial_pct": 10.03,
+  "rendered_disc_pct": 2.39,
+  "ratio": 0.238,
+  "visual_ratio": 0.162,
+  "recall": 0.195,
+  "precision": 0.819
+ },
+ "W Port Huron core": {
+  "chunks": 88,
+  "trees": 45595,
+  "aerial_pct": 6.01,
+  "rendered_disc_pct": 5.24,
+  "ratio": 0.872,
+  "visual_ratio": 0.593,
+  "recall": 0.595,
+  "precision": 0.682
+ },
+ "W St Clair/south": {
+  "chunks": 264,
+  "trees": 73025,
+  "aerial_pct": 7.03,
+  "rendered_disc_pct": 2.67,
+  "ratio": 0.38,
+  "visual_ratio": 0.259,
+  "recall": 0.245,
+  "precision": 0.645
+ },
+ "W Wadhams/Kimball/Marysville": {
+  "chunks": 344,
+  "trees": 85132,
+  "aerial_pct": 7.12,
+  "rendered_disc_pct": 2.85,
+  "ratio": 0.4,
+  "visual_ratio": 0.272,
+  "recall": 0.264,
+  "precision": 0.66
+ }
+}
