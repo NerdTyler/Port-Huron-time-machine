@@ -158,7 +158,7 @@ ingress:
     service: http://localhost:3015
   - hostname: book.argutus.party
     service: http://localhost:3016
-  # ... berberian.us / www / sam rules ...
+  # ... argutus.party / www / sam rules ...
   - service: http_status:404
 ```
 
